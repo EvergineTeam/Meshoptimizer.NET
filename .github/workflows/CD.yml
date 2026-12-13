@@ -60,8 +60,8 @@ jobs:
       generator-project: "MeshOptimizerGen/MeshOptimizerGen/MeshOptimizerGen.csproj"
       generator-name: "MeshOptimizer"
       binding-project: "MeshOptimizerGen/Evergine.Bindings.MeshOptimizer/Evergine.Bindings.MeshOptimizer.csproj"
-      target-framework: "net10.0"
-      dotnet-version: "10.x"
+      target-framework: "net11.0"
+      dotnet-version: "11.x"
       nuget-version: "6.x"
       # Generation runs on Windows because that is where the CppAst generator can
       # read the header at all. The libclang shipped in the NuGet package carries
