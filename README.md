@@ -12,6 +12,8 @@ nothing here to keep up to date by hand.
 [![CD](https://github.com/EvergineTeam/Meshoptimizer.NET/actions/workflows/CD.yml/badge.svg)](https://github.com/EvergineTeam/Meshoptimizer.NET/actions/workflows/CD.yml)
 [![Nuget](https://img.shields.io/nuget/v/Evergine.Bindings.MeshOptimizer?logo=nuget)](https://www.nuget.org/packages/Evergine.Bindings.MeshOptimizer)
 
+> Targets .NET 11 (`net11.0`). On .NET 10, stay on `Evergine.Bindings.MeshOptimizer` 2026.10.1.20, the last version built for it.
+
 ## Purpose
 
 When a GPU renders triangle meshes, various stages of the GPU pipeline have to process vertex and index data. The efficiency of these stages depends on the data you feed to them; this library provides algorithms to help optimize meshes for these stages, as well as algorithms to reduce the mesh complexity and storage overhead.
